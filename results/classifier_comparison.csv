@@ -1,0 +1,4 @@
+classifier,accuracy,macro_f1
+rules,0.909,0.8
+zeroshot,0.359,0.299
+logreg,0.823,0.609

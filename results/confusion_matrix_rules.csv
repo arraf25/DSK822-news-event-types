@@ -1,0 +1,8 @@
+,analyst_up,analyst_down,analyst_other,earnings,mna,legal,other
+analyst_up,12,0,0,0,0,0,0
+analyst_down,0,16,0,0,0,0,0
+analyst_other,0,0,20,0,0,0,1
+earnings,1,0,0,47,1,0,3
+mna,0,0,0,0,17,2,3
+legal,0,0,0,0,0,18,4
+other,5,1,1,1,1,0,86
