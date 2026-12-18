@@ -1,0 +1,11 @@
+pandas
+numpy
+pyarrow
+statsmodels
+scikit-learn
+sentence-transformers
+transformers
+torch
+pysentiment2
+openpyxl
+matplotlib
