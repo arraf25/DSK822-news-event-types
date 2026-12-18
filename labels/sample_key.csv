@@ -1,0 +1,301 @@
+label_id,news_row,Stock_symbol,Date,title,rule_type,stratum,kept
+1,3762593,NKE,2015-08-11 00:00:00 UTC,See Which Of The Latest 13F Filers Holds Nike,other,kept_random,True
+2,2854886,CNQ,2022-09-12 00:00:00 UTC,Canadian Natural Resources (CNQ) Outpaces Stock Market Gains: What You Should Know,other,kept_random,True
+3,3915270,PBR-A,2023-12-05 00:00:00 UTC,The Best Way to Play META Stock Now,other,dropped_random,False
+4,2993306,DIS,2022-11-20 00:00:00 UTC,Walt Disney Appoints Robert Iger As CEO,other,kept_random,True
+5,3752744,NIO,2023-09-06 00:00:00 UTC,Deutsche Bank Maintains NIO Inc - ADR (NIO) Buy Recommendation,analyst_other,kept_random,True
+6,2251520,WLL,2019-03-15 00:00:00 UTC,Investors Should Sell Oasis Petroleum And Buy Whiting Petroleum,other,dropped_random,False
+7,974652,ANTM,2018-07-25 00:00:00 UTC,Anthem (ANTM) Q2 Earnings Surpass Estimates,earnings,dropped_random,False
+8,4254267,TME,2021-02-04 00:00:00 UTC,Why Tencent Music Stock Rose 38% in January,other,kept_random,True
+9,402262,HAIN,2012-08-23 00:00:00 UTC,Jim Cramer Interviews CEO Irwin David Simon of Hain Celestial Group,other,kept_random,True
+10,2931048,CVX,2022-11-04 00:00:00 UTC,Chevron Corporation (CVX) is Attracting Investor Attention: Here is What You Should Know,other,kept_random,True
+11,4080741,RNG,2023-04-24 00:00:00 UTC,Unusual Put Option Trade in RingCentral Inc. - (RNG) Worth $202.49K,other,kept_random,True
+12,1054386,BKE,2015-09-07 00:00:00 UTC,Buckle Falls Following Dismal August Comparable Sales,other,kept_random,True
+13,1516014,HP,2014-12-10 00:00:00 UTC,Helmerich & Payne Downgraded to Sell Amid Low Oil Prices - Analyst Blog,analyst_down,kept_by_type,True
+14,281968,EQIX,2014-07-24 00:00:00 UTC,"Barclays Initiates Coverage on Equinix, Inc. at Equal-weight, Announces $220.00 PT",analyst_other,kept_by_type,True
+15,252765,DTE,2020-01-13 00:00:00 UTC,"Credit Suisse Upgrades DTE Energy to Neutral, Raises Price Target to $132",analyst_up,kept_by_type,True
+16,176972,CNX,2020-01-30 00:00:00 UTC,CNX Resources Q4 Net Loss $1.45/Share,earnings,kept_random,True
+17,4600340,XPO,2016-12-14 00:00:00 UTC,3 Top Stocks Investors Continue to Overlook,other,dropped_random,False
+18,1242668,DK,2020-05-05 00:00:00 UTC,"Delek US Holdings (DK) Reports Q1 Loss, Tops Revenue Estimates",earnings,kept_random,True
+19,2498083,ANET,2019-12-20 00:00:00 UTC,Better Buy: Arista Networks vs. Juniper Networks,other,kept_random,True
+20,231290,DG,2013-12-06 00:00:00 UTC,"Goldman Sachs Upgrades Dollar General Corporation to Buy, Added to 'Conviction Buy' List, Raises PT to $71.00",analyst_up,kept_by_type,True
+21,1247029,DLR,2018-03-28 00:00:00 UTC,Digital Realty Achieves Operational Excellence for 11th Year,other,kept_random,True
+22,2476041,AMGN,2015-12-21 00:00:00 UTC,9 Great Dividend-Paying Stocks for 2016,other,dropped_random,False
+23,2350342,ACN,2021-08-24 00:00:00 UTC,"Technology Sector Update for 08/24/2021: ACN,SKYT,PANW,VNET",other,kept_random,True
+24,4156207,SO,2016-12-27 00:00:00 UTC,"Pattern Energy Group Inc. (PEGI) Ex-Dividend Date Scheduled for December 28, 2016",other,dropped_random,False
+25,877871,WWW,2017-11-08 00:00:00 UTC,Wolverine Worldwide Raises FY17 Adj. EPS Guidance From $1.50-$1.60 As Of May 10 To $1.67-$1.72 vs $1.61 Est.,earnings,kept_random,True
+26,64384,ASTE,2017-07-25 00:00:00 UTC,"Astec Industries Shares Resume Trade, Not Yet Seeing Updated Last Indication",other,kept_by_type,True
+27,75360,AWK,2012-03-02 00:00:00 UTC,"Hearing Robert W. Baird Downgrades American Water Works from Outperform to Neutral, PT $35",analyst_down,kept_by_type,True
+28,2508300,APD,2022-10-19 00:00:00 UTC,Air Products and Chemicals (APD) Stock Moves -0.38%: What You Should Know,other,kept_random,True
+29,1683309,LNT,2018-10-09 00:00:00 UTC,IBD Rating Upgrades: Alliant Energy Shows Improved Technical Strength,analyst_up,kept_by_type,True
+30,404948,HAS,2018-05-01 00:00:00 UTC,"Watching Hasbro Shares Amid Report Co. Will Purchase Franchises Of Sabine Entertainment For ~$520M In Cash, Stock",other,kept_by_type,True
+31,3771500,NOC,2023-01-13 00:00:00 UTC,"Friday Sector Laggards: Defense, Auto Dealerships",other,dropped_random,False
+32,4484341,WDC,2019-03-29 00:00:00 UTC,"Pre-Market Most Active for Mar 29, 2019 : TAK, AZN, SQQQ, BB, QQQ, CHK, NIO, AMD, BABA, WDC, TVIX, MU",other,kept_random,True
+33,3950244,PFG,2017-03-31 00:00:00 UTC,Principal Financial (PFG) on Growth Track: Time to Invest?,other,kept_random,True
+34,57141,APO,2017-07-09 00:00:00 UTC,ClubCorp to be Acquired by Certain Investment Funds Affiliated with Apollo Global Management for $17.12/Share in Cash,mna,kept_random,True
+35,200560,CTAS,2015-12-21 00:00:00 UTC,"Cintas Updates FY Outlook: Sees FY16 Sales $4.825B-$4.88B vs $4.86B Est., EPS from Continuing Operations $3.83-$3.90 vs $3.90 Est.",earnings,kept_random,True
+36,112022,BMY,2018-02-16 00:00:00 UTC,"Stocks That Made New 52-Wk Highs Earlier Include: Accenture, M&T Bank, PNC, Ansys, Lockheed Martin, Deere, Raytheon, Intuit, Comerica, Interpuclic, Northrop Grumman, VeriSign, Estee Lauder, Bristol-Myers, Red Hat, Nike, NVIDIA and Global Payments",other,kept_by_type,True
+37,20984,ADSK,2012-06-20 00:00:00 UTC,"Goldman Sachs Reiterates Sell Rating, $29 PT for Autodesk",analyst_other,kept_by_type,True
+38,4375539,UOCT,2023-11-15 00:00:00 UTC,Turning $500 Monthly Into $1 Million Could Be as Simple as Investing in This Index,other,dropped_random,False
+39,559882,MMSI,2019-09-10 00:00:00 UTC,"UPDATE: Raymond James Downgrades Merit Medical Systems To Market Perform As Firm Has 'been frustrated with recent execution, and have concerns that the acquisitions over the last few years have increased the complexity of the business'",analyst_down,kept_by_type,True
+40,572153,MRK,2014-04-11 00:00:00 UTC,Google Honors Chemist Percy Julian & His Contributions,other,dropped_random,False
+41,206775,CVM,2014-06-02 00:00:00 UTC,"CEL-SCI Announces Approval for Expanded Immunotherapy Phase III Head, Neck Cancer Trial Into UK",other,kept_by_type,True
+42,2902241,CRM,2021-10-04 00:00:00 UTC,"IVV, CRM, PEP, TXN: Large Outflows Detected at ETF",other,kept_random,True
+43,749179,SIF,2017-12-20 00:00:00 UTC,"SIFCO Industries Reports Q4 EPS $(0.68) vs $(1.34) In Same Qtr. Last Year, Sales $28.5M vs $31.9M YoY",earnings,kept_by_type,True
+44,1299704,EGY,2015-08-06 00:00:00 UTC,"VAALCO Energy EPS in-line, beats on revenue",earnings,kept_random,True
+45,3785873,NSC,2022-07-13 00:00:00 UTC,Why Norfolk Southern (NSC) Could Beat Earnings Estimates Again,earnings,kept_random,True
+46,460308,ITW,2018-10-25 00:00:00 UTC,"Wells Fargo Maintains Outperform on Illinois Tool Works, Lowers Price Target to $145",analyst_other,kept_by_type,True
+47,26028,AEZS,2015-09-21 00:00:00 UTC,Aeterna Zentaris Fall 25% Premarket Following Announcement of Amendment to Series B Warrants,other,dropped_random,False
+48,4492372,WFC,2022-02-17 00:00:00 UTC,Wells Fargo can reach 15% ROTE goal as rates rise- CFO,other,kept_random,True
+49,1394196,FNHC,2019-04-08 00:00:00 UTC,FedNat Insurance anticipates claims of $7M related to severe weather system,other,dropped_random,False
+50,2841128,CMG,2019-04-15 00:00:00 UTC,A Foolish Take: American Teens Love This Private Fast-Food Chain,other,dropped_random,False
+51,39546,ALGN,2014-10-23 00:00:00 UTC,"Align Technology, Inc. Sees Q4 EPS $0.47-0.50 vs $0.51 Est",earnings,kept_random,True
+52,1681626,LMT,2020-05-29 00:00:00 UTC,Lockheed Martin Wins $394M Navy Deal to Support F-35 Aircraft,other,kept_by_type,True
+53,3272566,FNK,2015-02-10 00:00:00 UTC,"AGCO Corporation (AGCO) Ex-Dividend Date Scheduled for February 11, 2015",other,dropped_random,False
+54,367537,GILD,2016-11-09 00:00:00 UTC,Biotech Is Getting A Big Boost Following Clinton's Loss,other,dropped_random,False
+55,169786,CMG,2015-12-29 00:00:00 UTC,Can Chipotle Make A Comeback?,other,kept_random,True
+56,689017,PRGO,2014-07-15 00:00:00 UTC,UPDATE: Perrigo Declines Comment on Monday's Rumor of a Potential Sale,other,kept_random,True
+57,3755824,NIO,2020-10-17 00:00:00 UTC,Is Cerence Stock Headed to $82?,other,dropped_random,False
+58,4087246,ROL,2020-07-07 00:00:00 UTC,Why Rollins Stock Is Up 27.8% Over the First Half of 2020,other,kept_by_type,True
+59,423520,HSIC,2015-11-04 00:00:00 UTC,"Henry Schein Reports Q3 EPS $1.55 vs Est $1.47, Sales $2.69B Vs Est $2.70B",earnings,kept_random,True
+60,3898447,PAG,2017-05-01 00:00:00 UTC,"Penske Automotive (PAG) Q1 Earnings in Line, Revenues Beat",earnings,kept_random,True
+61,2339216,ACGLO,2023-12-14 00:00:00 UTC,"Notable Friday Option Activity: CNK, ATMU, HUN",other,dropped_random,False
+62,2572524,BB,2022-06-13 00:00:00 UTC,"Technology Sector Update for 06/13/2022: AAPL, PINS, BB, XLK, SOXX",other,kept_random,True
+63,2085865,STE,2014-12-22 00:00:00 UTC,Medical Supplier Steris Eyes Big Returns From Buyout,mna,kept_by_type,True
+64,719878,RFP,2014-10-30 00:00:00 UTC,Resolute Forest Products Inc. Reports Prelim. Q3 EPS $0.18 vs $0.25 Est,earnings,dropped_random,False
+65,1803224,NFG,2015-05-01 00:00:00 UTC,National Fuel Gas' (NFG) CEO Ron Tanski on Q1 2015 Results - Earnings Call Transcript,earnings,kept_random,True
+66,2515964,APTV,2023-07-19 00:00:00 UTC,Are Business Services Stocks Lagging AirSculpt Technologies (AIRS) This Year?,other,dropped_random,False
+67,1566608,INFY,2019-12-06 00:00:00 UTC,"Domo, Inc. (DOMO), Infosys Limited (INFY) & Pareteum Corporation (TEUM) - Bronstein, ...",other,kept_random,True
+68,908311,ABEV,2019-10-10 00:00:00 UTC,Court win for Ambev,legal,kept_by_type,True
+69,373659,GLOB,2015-02-11 00:00:00 UTC,"Globant Reports Q4 EPS $0.24 Vs Est $0.19, Sales $53.81M Vs Est $55.1M",earnings,kept_by_type,True
+70,859248,WABC,2012-07-16 00:00:00 UTC,UPDATE: WestAmerica Bancorp 2Q EPS In Line With Expectations of $0.75,earnings,kept_by_type,True
+71,1108103,CEL,2015-05-13 00:00:00 UTC,Cellcom launching triple-play package in competitive Israel,other,dropped_random,False
+72,4427501,VFC,2022-12-05 00:00:00 UTC,"S&P 500 Movers: VFC, MGM",other,kept_random,True
+73,3520405,HST,2012-12-04 00:00:00 UTC,Host Hotels Acquires in Europe - Analyst Blog,mna,kept_by_type,True
+74,667403,PENN,2015-07-31 00:00:00 UTC,"Penn National Gaming Reports Deal to Buy Prairie State Gaming, No Terms Disclosed",mna,kept_random,True
+75,163207,CLX,2020-05-20 03:06:31 UTC,United Airlines Announces United CleanPlus; Clorox Products to Be Used At Co.'s Hub Airports,other,kept_random,True
+76,1193344,CTO,2020-05-06 00:00:00 UTC,Consolidated-Tomoka (CTO) Moves to Strong Buy: Rationale Behind the Upgrade,analyst_up,kept_by_type,True
+77,1966247,RAND,2019-08-06 00:00:00 UTC,Rand Capital 2019 Q2 - Results - Earnings Call Slides,earnings,dropped_random,False
+78,3893357,OXY,2021-09-27 00:00:00 UTC,"Monday Sector Leaders: Energy, Financial",other,dropped_random,False
+79,2650524,BNO,2016-04-18 00:00:00 UTC,How to Profit from the Failed Doha Meeting via ETFs,other,dropped_random,False
+80,3923406,PCG,2020-12-23 00:00:00 UTC,"After Hours Most Active for Dec 23, 2020 : DDD, MDLA, VIAC, AAPL, ABEV, AFL, GPS, PCG, NYMT, SBGI, PAGP, DISH",other,kept_random,True
+81,2117047,TEL,2016-07-20 00:00:00 UTC,"TE Connectivity beats by $0.05, misses on revenue",earnings,kept_by_type,True
+82,13750,ACTG,2016-09-29 00:00:00 UTC,"Acacia Announces Settlement With Nexus Display, Terms Not Disclosed",legal,kept_by_type,True
+83,3430696,GSK,2020-04-29 00:00:00 UTC,U.S. FDA gives broader approval to GSK's Zejula for ovarian cancer,legal,kept_by_type,True
+84,1993375,RLI,2011-08-10 00:00:00 UTC,RLI Corp. Upgraded - Analyst Blog,analyst_up,kept_by_type,True
+85,642197,OKE,2013-05-01 00:00:00 UTC,"Morgan Stanley Downgraded ONEOK, Inc. to Equal-weight",analyst_down,kept_by_type,True
+86,3303373,FVCB,2019-04-18 00:00:00 UTC,"Fvcbankcorp, Inc. (FVCB) Misses Q1 Earnings and Revenue Estimates",earnings,kept_random,True
+87,3844703,OFLX,2021-04-29 00:00:00 UTC,"Omega Flex, Inc.'s (NASDAQ:OFLX) Stock Has Shown Weakness Lately But Financial Prospects Look Decent: Is The Market Wrong?",other,kept_random,True
+88,271164,EHTH,2014-08-01 00:00:00 UTC,"Bank of America Downgrades eHealth, Inc. to Neutral, Announces $24.00 PT",analyst_down,kept_by_type,True
+89,3880013,OXLCM,2023-12-07 00:00:00 UTC,Loan Growth to Aid Commerce Bancshares (CBSH) Amid Cost Woes,other,dropped_random,False
+90,524624,LPLA,2016-10-24 00:00:00 UTC,LPL Financial Shares Spiked Sharply Higher to Session High of $31.31 as Hearing Traders Discussed Unconfirmed Takeover Interest; Stock Quickly Pared Gains But Remain ~1% Higher for Session,mna,kept_by_type,True
+91,2145788,TRP,2018-02-16 00:00:00 UTC,TransCanada Corporation 2017 Q4 - Results - Earnings Call Slides,earnings,dropped_random,False
+92,22308,AEE,2015-02-25 00:00:00 UTC,Ameren Corporation Reports Quarter EPS of $0.19; Sees FY15 EPS $2.45-2.65,earnings,kept_by_type,True
+93,1223709,DEO,2020-04-15 00:00:00 UTC,"Jolley Asset Management, LLC Buys Alphabet Inc, Diageo PLC, Coca-Cola Co, Sells Delta Air Lines ...",other,kept_random,True
+94,106493,BKU,2018-09-18 00:00:00 UTC,BankUnited Downgraded By Morgan Stanley On Headwinds Facing Mid-Cap Banks,analyst_down,kept_by_type,True
+95,4608645,YUMC,2017-02-17 00:00:00 UTC,3 Things Every Investor Needs to Know About Yum China Holdings Inc,other,kept_random,True
+96,650803,OSK,2012-08-09 00:00:00 UTC,Shares of Oshkosh Spike After Carl Icahn Pushes for Spinoff,mna,kept_by_type,True
+97,832224,UMC,2016-12-14 00:00:00 UTC,UMC to Acquire Up to 8.9% Stake in Best Elite International for Up to $67.5M,mna,kept_by_type,True
+98,972185,ANF,2018-12-27 00:00:00 UTC,"Zacks.com featured highlights include: Crocs, Abercrombie & Fitch, salesforce.com and Sprint",other,kept_random,True
+99,4590694,XNET,2017-12-12 00:00:00 UTC,Asian ADRs Move Lower in Tuesday Trading,other,dropped_random,False
+100,3276486,FOX,2021-06-18 00:00:00 UTC,First Week of August 20th Options Trading For Fox,other,kept_random,True
+101,2546628,ATO,2023-08-25 00:00:00 UTC,"Atmos Energy (ATO) to Gain From Customer Additions, Investments",other,kept_random,True
+102,1809698,NLS,2016-07-31 00:00:00 UTC,Notable earnings after Monday's close,earnings,dropped_random,False
+103,505932,LBTYA,2020-04-08 00:00:00 UTC,"Deutsche Bank Reinstates Buy on Liberty Global, Announces $30 Price Target",analyst_other,kept_by_type,True
+104,407611,HCA,2019-04-23 00:00:00 UTC,"Raymond James Upgrades HCA Healthcare, Inc. Common Stock to Outperform, Announces $135 Price Target",analyst_up,kept_by_type,True
+105,2952762,DBC,2019-01-25 00:00:00 UTC,Preferred ETF and Commodity: 2 ETFs to Watch on Outsized Volume,other,dropped_random,False
+106,31308,AGNC,2011-03-16 00:00:00 UTC,Deutsche Bank Maintains AGNC's Hold Rating,analyst_other,kept_random,True
+107,2108269,TAP,2016-06-06 00:00:00 UTC,Wall Street Breakfast: Investor Eyes Shift Back To Yellen,other,dropped_random,False
+108,1815880,NOV,2019-07-24 00:00:00 UTC,What's in Store for National Oilwell's (NOV) Q2 Earnings?,earnings,kept_random,True
+109,4400237,USNA,2014-07-30 00:00:00 UTC,Markets Mixed; Sprint Posts Profit,other,dropped_random,False
+110,3781577,NOW,2020-01-13 00:00:00 UTC,Why ServiceNow Stock Jumped 59% Last Year,other,kept_random,True
+111,2093926,SUB,2019-10-16 00:00:00 UTC,"Karpus Management, Inc. Buys Western Asset Inflation Linked Income Fund, Vanguard Long-Term ...",other,dropped_random,False
+112,3468979,HCSG,2019-07-31 00:00:00 UTC,Healthcare Services Group Inc (HCSG) Q2 2019 Earnings Call Transcript,earnings,kept_random,True
+113,378863,GNW,2014-11-10 00:00:00 UTC,"Compass Point Maintains Neutral on Genworth Financial Inc, Lowers PT to $12.00",analyst_other,kept_random,True
+114,1268828,DUK,2015-09-30 00:00:00 UTC,"Duke Energy, NC Reach $7 Million Settlement over Coal Ash",legal,kept_random,True
+115,3628986,MAIN,2023-03-27 00:00:00 UTC,Main Street Capital (MAIN) Outpaces Stock Market Gains: What You Should Know,other,kept_random,True
+116,338270,FMS,2011-11-09 00:00:00 UTC,FDA Clears Enhanced Features on Fresenius Medical Care's 2008T,legal,kept_by_type,True
+117,277831,ENR,2014-01-27 00:00:00 UTC,Energizer Announces Nicholson to Step Down from Board,other,kept_random,True
+118,561314,MNKD,2010-06-16 00:00:00 UTC,"Mad Money Lightning Round OT: Cramer Likes CERN And XIDE, Dislikes MNKD",other,kept_random,True
+119,1378374,FICO,2020-03-18 00:00:00 UTC,INVESTIGATION REMINDER: The Schall Law Firm Announces it is Investigating Claims Against Fair ...,legal,kept_by_type,True
+120,666109,PEBK,2015-10-19 00:00:00 UTC,Peoples Bancorp Reports Q3 EPS $0.45 vs. Prior Year Quarter $0.43,earnings,kept_by_type,True
+121,2153896,TSM,2015-01-31 00:00:00 UTC,Tracking Ken Fisher's Fisher Asset Management Portfolio - Q4 2014 Update,earnings,dropped_random,False
+122,1134591,CLFD,2020-04-16 00:00:00 UTC,Clearfield (CLFD) Earnings Expected to Grow: Should You Buy?,earnings,kept_by_type,True
+123,1639346,KLAC,2018-08-20 00:00:00 UTC,Stock Upgrades: KLA Tencor Shows Rising Relative Strength,analyst_up,kept_by_type,True
+124,3340376,GE,2014-01-07 00:00:00 UTC,GE Healthcare Acquires Thermo Fisher Biz - Analyst Blog,mna,kept_by_type,True
+125,4124444,SEAC,2018-12-10 00:00:00 UTC,"Earnings Reaction History: SeaChange International Inc., 100.0% Follow-Through Indicator, 8.7% Sensitive",earnings,dropped_random,False
+126,2637433,BKNG,2022-02-25 00:00:00 UTC,"Noteworthy Friday Option Activity: BKNG, FLR, CLF",other,kept_by_type,True
+127,2937333,CWBC,2023-11-11 00:00:00 UTC,Janney Montgomery Scott Upgrades Community West Bancshares (CWBC),analyst_up,kept_random,True
+128,585303,MTW,2013-01-28 00:00:00 UTC,Manitowoc to Divest Jackson Unit to Hoshizaki USA Holdings,mna,kept_by_type,True
+129,2411112,AIG,2012-06-29 00:00:00 UTC,AIG Issues Notes Worth $750M - Analyst Blog,other,kept_random,True
+130,375286,GME,2020-03-23 00:00:00 UTC,GameStop shares are trading lower after the company announced it will temporarily shut down all US stores amid Coronavirus outbreak.,other,kept_random,True
+131,4454905,VRSK,2015-11-19 00:00:00 UTC,Bullish Two Hundred Day Moving Average Cross - VRSK,other,kept_random,True
+132,3628690,MAC,2014-04-29 00:00:00 UTC,"After-Hours Earnings Report for April 29, 2014 : EBAY, ESRX, ACE, AFL, EIX, BXP, STX, MAR, FISV, ACMP, VRSK, MAC",earnings,kept_random,True
+133,341444,FOSL,2012-05-16 00:00:00 UTC,UPDATE: Citigroup Upgrades Fossil to Buy on Pullback,analyst_up,kept_by_type,True
+134,1378114,FIBK,2019-10-23 00:00:00 UTC,First Interstate BancSystem (FIBK) Q3 Earnings Match Estimates,earnings,kept_random,True
+135,790908,TFX,2016-07-12 00:00:00 UTC,KeyBanc Downgrades Teleflex to Sector Weight,analyst_down,kept_by_type,True
+136,2180969,UHS,2018-10-24 00:00:00 UTC,Top-Rated Universal Health Services Near Buy Zone With Earnings Due,earnings,kept_random,True
+137,3286793,FSMB,2023-12-06 00:00:00 UTC,"Technology Sector Update for 12/06/2023: S, BOX, CRDO, XLK, XSD",other,dropped_random,False
+138,1664785,LBTYK,2018-08-14 00:00:00 UTC,Tracking Allan Mecham's Arlington Value Capital Portfolio - Q2 2018 Update,earnings,dropped_random,False
+139,1352897,EXPE,2020-02-07 00:00:00 UTC,Wally Weitz Comments on Expedia,other,kept_random,True
+140,3615906,KTB,2020-07-27 00:00:00 UTC,Why Kontoor Brands Is Up 12% Today,other,kept_random,True
+141,3282888,FSLR,2020-11-25 00:00:00 UTC,FSLR Crosses Above Average Analyst Target,other,kept_random,True
+142,70673,AVA,2017-03-20 00:00:00 UTC,Avista Offers Statement Following Proposals for Solar Energy Project,other,kept_random,True
+143,3856084,ONEW,2023-08-02 00:00:00 UTC,Onewater Marine Inc - (ONEW) Price Target Increased by 5.90% to 40.12,analyst_other,kept_by_type,True
+144,89245,BAX,2014-10-24 00:00:00 UTC,UPDATE: Baxter Announces FDA Approval of OBIZUR for Acquired Hemophilia A,legal,kept_random,True
+145,311258,EXEL,2015-11-10 00:00:00 UTC,Exelixis Release Confirms FDA Approval of COTELLIC in Combo with Vemurafenib for Treatment of Advanced Melanoma,legal,kept_by_type,True
+146,135489,CAT,2011-09-20 00:00:00 UTC,Caterpillar CIO and VP John Heller to Retire,other,kept_random,True
+147,878238,WYY,2017-05-09 00:00:00 UTC,WidePoint Acquires Probaris' Probaris ID for $400K,mna,kept_by_type,True
+148,4618860,ZM,2021-12-02 00:00:00 UTC,Zoom Stock Plunged. Is This a Buying Opportunity?,other,kept_random,True
+149,573085,MRK,2010-07-30 00:00:00 UTC,Merck Posts Mixed Results (MRK),other,kept_by_type,True
+150,394299,GSAT,2018-08-09 00:00:00 UTC,Chardan Capital Downgrades Globalstar On Monetization Concerns,analyst_down,kept_by_type,True
+151,419160,HOG,2017-06-30 00:00:00 UTC,Harley-Davidson Shares Spike ~$0.60 Over Last Min As Traders Circulating Renewed Chatter,other,kept_random,True
+152,876306,WSO,2019-07-18 00:00:00 UTC,"Watsco Q2 EPS $2.4 Misses $2.54 Estimate, Sales $1.372B Miss $1.39B Estimate",earnings,kept_random,True
+153,1929702,PPG,2015-10-15 00:00:00 UTC,"PPG Industries' (PPG) Q3 Earnings Meet, Profits Rise",earnings,kept_random,True
+154,318059,FBIZ,2014-04-24 00:00:00 UTC,"First Business Financial Services, Inc. Reports Q1 EPS of $0.84 vs $0.90 Est; Revenue of $13.10M vs $12.75M Est",earnings,kept_random,True
+155,3407647,GS,2022-01-19 00:00:00 UTC,"Noteworthy Wednesday Option Activity: GS, BKNG, MRNA",other,kept_random,True
+156,763966,SON,2020-02-19 00:00:00 UTC,"Wells Fargo Maintains Equal-Weight on Sonoco Products, Lowers Price Target to $58",analyst_other,kept_by_type,True
+157,175054,CNK,2015-06-09 00:00:00 UTC,"Topeka Capital Upgrades Cinemark Holdings to Buy, Raises PT to $47.00",analyst_up,kept_by_type,True
+158,3802202,NVDA,2023-12-05 00:00:00 UTC,"SPY, NVDA, GOOGL, META: Large Inflows Detected at ETF",other,kept_random,True
+159,1082481,BUD,2018-11-12 00:00:00 UTC,Anheuser-Busch InBev -2% after Argus downgrade,analyst_down,kept_by_type,True
+160,3646054,MHF,2015-02-17 00:00:00 UTC,"Western Asset Municipal High Income Fund, Inc. (MHF) Ex-Dividend Date Scheduled for February 18, 2015",other,dropped_random,False
+161,3140453,EQR,2022-02-24 00:00:00 UTC,American Tower (AMT) Q4 AFFO Misses & Revenues Beat Estimates,earnings,dropped_random,False
+162,4109901,SBI,2021-03-02 00:00:00 UTC,EXCLUSIVE-RBI restricting banks from raising stakes in insurance firms - sources,other,dropped_random,False
+163,4223416,TELA,2019-11-14 00:00:00 UTC,"Thursday 11/14 Insider Buying Report: CODI, TELA",other,kept_by_type,True
+164,561699,MNRO,2019-10-24 00:00:00 UTC,"Monro Q2 EPS $0.6 Misses $0.71 Estimate, Sales $324.113M Miss $330.03M Estimate",earnings,kept_random,True
+165,2249404,WHR,2015-04-28 00:00:00 UTC,More on Whirlpool's Q1,earnings,kept_by_type,True
+166,1268237,DUK,2018-06-05 00:00:00 UTC,Duke Energy reaches settlement to curb legislative push for $13B grid plan,legal,kept_by_type,True
+167,781484,SYNA,2015-10-01 00:00:00 UTC,"Synaptics Buy Thesis Unchanged At Mizuho, Despite Bloomberg Report Of Rejected Bid",other,kept_random,True
+168,115043,BOCH,2020-01-17 06:01:48 UTC,Bank of Commerce Holdings Q4 EPS $0.24 Up From $0.21 YoY,earnings,dropped_random,False
+169,1824991,NSSC,2019-06-20 00:00:00 UTC,Fed Statement Keeps Rally Alive,other,dropped_random,False
+170,926140,AEO,2012-08-22 00:00:00 UTC,American Eagle Upgrades '12 View Despite 3.3% Dip in 2Q Net,analyst_up,kept_by_type,True
+171,131343,CAKE,2010-05-11 00:00:00 UTC,RW Baird Upgrades CAKE To Outperform,analyst_up,kept_by_type,True
+172,1656713,KT,2014-04-09 00:00:00 UTC,KT Corp. (KT) Jumps: Stock Rises 7.7% - Tale of the Tape,other,kept_random,True
+173,3765019,NKLA,2020-08-05 00:00:00 UTC,Why Nikola Stock Fell Sharply After Earnings,earnings,dropped_random,False
+174,3822049,NXRT,2022-06-10 00:00:00 UTC,Why NexPoint Residential Trust Inc. (NXRT) is a Top Dividend Stock for Your Portfolio,other,kept_random,True
+175,357909,GBX,2010-09-27 00:00:00 UTC,Greenbrier Announces New Railcar Orders Valued at Approximately $200M,other,kept_random,True
+176,3990354,POST,2014-11-24 00:00:00 UTC,Post Holdings Q4 Earnings: Acquisitions Set to Pay Off in 2015?,earnings,kept_random,True
+177,2705620,BURL,2022-08-17 00:00:00 UTC,Bear Of The Day: Burlington Stores (BURL),other,kept_by_type,True
+178,1998461,ROK,2017-11-28 00:00:00 UTC,Emerson ditches bid to acquire Rockwell,mna,kept_by_type,True
+179,2813654,CLF,2022-10-10 00:00:00 UTC,"Monday's ETF Movers: FXZ, CQQQ",other,dropped_random,False
+180,3691232,MSFT,2023-10-16 00:00:00 UTC,Why Microsoft Rallied Today,other,kept_random,True
+181,956222,ALLE,2019-01-10 00:00:00 UTC,"Research Report Identifies FedEx, Amicus Therapeutics, National HealthCare, Allegion, Horizon ...",other,kept_random,True
+182,980836,AR,2019-06-12 00:00:00 UTC,Antero Resources: Watching The Growth Story Play Out,other,kept_random,True
+183,4148578,SMG,2013-05-06 00:00:00 UTC,"After-Hours Earnings Report for May 6, 2013 : APC, PAA, VNO, HOLX, MELI, FTR, FSLR, MR, PRA, PL, DPM, SMG",earnings,kept_by_type,True
+184,1465433,GRFS,2020-03-05 00:00:00 UTC,Grifols (GRFS) Upgraded to Strong Buy: Here's What You Should Know,analyst_up,kept_by_type,True
+185,1746994,MNKD,2015-03-02 00:00:00 UTC,Institutions Lend Out MannKind Shares To Make Profits But Depress The Price As Well,other,kept_random,True
+186,3451231,HAL,2016-05-12 00:00:00 UTC,How Has Baker Hughes' Revenue And EBITDA Changed Over The Last Five Years?,earnings,dropped_random,False
+187,2581525,BC,2017-02-01 00:00:00 UTC,"Leisure Stock Earnings Releases on Feb 2: ELY, PENN, SNOW",earnings,dropped_random,False
+188,2698488,BSMR,2023-08-03 00:00:00 UTC,Analysts Forecast 18% Upside For IHF,other,dropped_random,False
+189,2347126,ACI,2022-01-21 00:00:00 UTC,"Ex-Dividend Reminder: Clorox, Albertsons Companies and Krispy Kreme",other,kept_by_type,True
+190,2913324,CSGP,2022-04-26 00:00:00 UTC,"CoStar Group, Inc. Reports Rise In Q1 Income, but misses estimates",earnings,kept_by_type,True
+191,1393813,FNF,2018-08-21 00:00:00 UTC,Fidelity National Financial's Stewart deal gets Canada antitrust clearance,legal,kept_by_type,True
+192,1790166,NBR,2016-10-31 00:00:00 UTC,"Nabors, Saudi Aramco to form onshore drilling rig JV",other,kept_random,True
+193,1397596,FORTY,2018-03-15 00:00:00 UTC,Formula Systems reports Q4 results,earnings,kept_random,True
+194,666552,PEG,2012-11-02 00:00:00 UTC,"Deutsche Bank Maintains Public Service Enterprise Group at Hold, Lowers PT from $34 to $33",analyst_other,kept_by_type,True
+195,1484586,HAIN,2017-03-19 00:00:00 UTC,The Vetr community has downgraded $HAIN to 3-Stars,analyst_down,kept_by_type,True
+196,2373266,AEMD,2017-02-10 00:00:00 UTC,"After-Hours Earnings Report for February 10, 2017 : KNL, AEMD",earnings,kept_by_type,True
+197,3692715,MSFT,2023-07-13 00:00:00 UTC,U.S. FTC asks court to temporarily halt Microsoft's acquisition of Activision,legal,kept_by_type,True
+198,868560,WFC,2015-03-05 00:00:00 UTC,"Wells Fargo Tier 1 Common Capital Ratio Is 7.5% in Stress Test, Tier 1 Leverage Capital Ratio Is 6.4%",other,kept_random,True
+199,833758,URBN,2019-08-20 00:00:00 UTC,Urban Outfitters Trades Higher After Q2 Earnings Beat,earnings,kept_random,True
+200,3519949,HST,2020-02-20 00:00:00 UTC,Host Hotels & Resorts Q4 19 Earnings Conference Call At 10:00 AM ET,earnings,kept_random,True
+201,733184,RRC,2013-11-04 00:00:00 UTC,Range Resources Shares Down Nearly 2% Following Barclays Downgrade to Underweight,analyst_down,kept_by_type,True
+202,356753,GALT,2018-05-14 00:00:00 UTC,Galectin Therapeutics Shares Up 34% After Co. Announced It Would Proceed With Phase 3 Development Of GR-MD-02 For NASH Cirrhosis Following FDA Meeting,legal,kept_by_type,True
+203,3698231,MSI,2021-07-08 00:00:00 UTC,UK watchdog weighs probe of Motorola's Airwave network,legal,kept_random,True
+204,984290,ARCO,2012-10-31 00:00:00 UTC,"Beaten Down Brazil Offers Opportunities (EWZ, PBR, ITUB, ARCO, ABV)",other,kept_random,True
+205,134709,CAT,2014-11-20 00:00:00 UTC,"Stifel Nicolaus Initiates Coverage on Caterpillar, Inc. at Buy",analyst_other,kept_by_type,True
+206,1910224,PH,2019-01-31 00:00:00 UTC,"Parker-Hannifin beats by $0.09, revenue in-line",earnings,kept_random,True
+207,925772,AEO,2014-11-13 00:00:00 UTC,American Eagle Gains 10% on Upbeat Q3 Earnings Guidance - Analyst Blog,earnings,kept_random,True
+208,225109,DDD,2014-10-22 00:00:00 UTC,Deutsche Bank Downgrades 3D Systems Amid Profit Warning,analyst_down,kept_by_type,True
+209,3223951,FDX,2015-11-30 00:00:00 UTC,FedEx's Big Merger Plans Are Close to Becoming a Reality,mna,kept_by_type,True
+210,2804174,CIG-C,2023-12-12 00:00:00 UTC,7 Promising Penny Stocks With the Potential to Defy Expectations,other,dropped_random,False
+211,2961804,DDD,2014-02-20 00:00:00 UTC,3D Systems to Acquire Digital PlaySpace - Analyst Blog,mna,kept_by_type,True
+212,825158,TZOO,2011-04-25 00:00:00 UTC,Travelzoo Over 2% Higher After Benchmark Company Raises PT to $123; Upgrades to Buy (TZOO),analyst_up,kept_by_type,True
+213,3132869,EPD,2022-03-08 00:00:00 UTC,Enterprise Products Partners (EPD) Gains As Market Dips: What You Should Know,other,kept_random,True
+214,422468,HRTG,2017-11-27 00:00:00 UTC,Heritage Insurance Holdings Gets Regulatory Approval to Acquire Narragansett Bay Insurance Company,mna,kept_by_type,True
+215,482025,K,2017-11-02 00:00:00 UTC,11 Technical Levels Discussed On Thursday's PreMarket Prep,other,dropped_random,False
+216,561822,MNRO,2015-07-23 00:00:00 UTC,Monro Muffler Brake Sees FY15 EPS $0.54-$0.59 vs $0.57 Est.; Announces Deal to Buy 31 Stores,mna,kept_by_type,True
+217,1006774,AVA,2019-09-12 00:00:00 UTC,IBD Rating Upgrades: Avista Shows Improved Relative Price Strength,analyst_up,kept_by_type,True
+218,182636,COP,2010-02-16 00:00:00 UTC,"Benzinga’s Top Downgrades (DO, RIG, BLT, TOT, COP)",analyst_down,kept_by_type,True
+219,1519459,HRTX,2016-02-29 00:00:00 UTC,"FDA needs more time (again) to review Heron's SUSTOL NDA, new action date to be announced later this week",legal,kept_by_type,True
+220,182311,COP,2011-05-16 00:00:00 UTC,"Mad Money Lightning Round: Cramer Advises Investors To Buy Peabody Energy (COP, ARG, MOS, POT, DTG, MLNX, RVBD, ONNN, DE, BTU)",other,kept_random,True
+221,100170,BIDU,2016-01-13 00:00:00 UTC,"Report: Baidu Eyes Indian Market, Looking To Acquire 'Strategic Stakes'",mna,kept_by_type,True
+222,1011007,AVGO,2018-03-13 00:00:00 UTC,"Broadcom Deal Blocked, Tillerson Fired: Are Tech Stocks In Trouble?",other,kept_by_type,True
+223,967846,AMTD,2015-03-11 00:00:00 UTC,TD Ameritrade's (AMTD) February Client Trades Fall 2% - Analyst Blog,other,kept_random,True
+224,275423,EMR,2010-11-30 00:00:00 UTC,"Benzinga's Top Downgrades (CHK, SNDA, EBAY, EMR)",analyst_down,kept_by_type,True
+225,1483910,HAE,2016-02-01 00:00:00 UTC,Haemonetics (HAE) Ron Gelbman on Q3 2016 Results - Earnings Call Transcript,earnings,kept_random,True
+226,2104373,SYNA,2014-08-06 00:00:00 UTC,Why Synaptics Shorters May be Making a HUGE Mistake,other,kept_random,True
+227,325077,FDX,2015-06-12 00:00:00 UTC,What The FedEx Bulls Are Saying,other,kept_random,True
+228,384451,GPN,2013-10-02 00:00:00 UTC,"Nomura Maintains Buy on Global Payments Inc., Raises PT to $57.00",analyst_other,kept_by_type,True
+229,293947,EWBC,2020-06-08 04:24:13 UTC,"Morgan Stanley Maintains Overweight on East West Bancorp, Raises Price Target to $48",analyst_other,kept_by_type,True
+230,1838923,NWSA,2019-05-02 00:00:00 UTC,Analysts Estimate News Corp. (NWSA) to Report a Decline in Earnings: What to Look Out for,earnings,kept_random,True
+231,990849,ARR,2013-03-15 00:00:00 UTC,"ARMOUR Residential REIT Inc (ARR) CEO Jeffrey J Zimmer buys 10,000 Shares",other,kept_random,True
+232,1017563,AXGN,2018-11-06 00:00:00 UTC,"AxoGen to Host Third Annual Analyst and Investor Day on November –9, —…–8",other,kept_random,True
+233,1645584,KNDI,2012-05-14 00:00:00 UTC,"Electric Vehicle Stocks in Need of a Tow? T3 Motion (TTTM), Kandi Technolgies (KNDI) & Zenn Motor Company (ZNN)",other,kept_by_type,True
+234,2491486,AMZN,2023-09-20 00:00:00 UTC,"Amazon plays catch-up with Alexa generative AI, shows off refreshed hardware",other,kept_by_type,True
+235,1967704,RBC,2017-10-18 00:00:00 UTC,"Profit Investment Management, LLC Buys Revlon Inc, Winnebago Industries Inc, LogMeIn Inc, Sells ...",other,dropped_random,False
+236,1474230,GVA,2015-06-12 00:00:00 UTC,Granite Construction (GVA) Wins $151M Roadway Project - Analyst Blog,other,kept_random,True
+237,4359771,UIS,2019-02-12 00:00:00 UTC,Unisys (UIS) Beats Q4 Earnings and Revenue Estimates,earnings,kept_by_type,True
+238,2225995,VSTM,2018-04-09 00:00:00 UTC,"FDA accepts Verastem's marketing application for blood cancer med duvelisib, action date October 5; shares up 33% premarket",legal,kept_by_type,True
+239,218454,DAN,2014-12-02 00:00:00 UTC,Dana Holding Corporation Extends Early Tender Time For Previously Announced Cash Tender Offer,mna,kept_by_type,True
+240,764259,SON,2011-10-20 00:00:00 UTC,"Deutsche Bank Downgrades Sonoco Products Company to Hold, PT Lowered to $33",analyst_down,kept_by_type,True
+241,66642,ATRC,2020-01-24 00:00:00 UTC,"Needham Maintains Buy on AtriCure, Raises Price Target to $48",analyst_other,kept_by_type,True
+242,2373784,AEO,2023-03-01 00:00:00 UTC,"American Eagle Outfitters Inc. Q4 Profit Increases, beats estimates",earnings,kept_by_type,True
+243,1032348,BBSI,2019-06-28 00:00:00 UTC,Should Value Investors Pick Barrett Business Services (BBSI)?,other,kept_random,True
+244,847170,VMC,2011-12-05 00:00:00 UTC,Top 4 Mid-Cap Stocks In The General Building Materials Industry With The Highest Cash,other,dropped_random,False
+245,1144453,CMCM,2019-11-13 00:00:00 UTC,Cheetah Mobile Inc. (CMCM) CEO Sheng Fu on Q3 2019 Results - Earnings Call Transcript,earnings,kept_by_type,True
+246,4274369,TRN,2016-07-25 00:00:00 UTC,Global Economic Headwinds Derail Westinghouse Air Brake Technologies Corp.'s Results,other,dropped_random,False
+247,4094178,RRR,2023-06-22 00:00:00 UTC,"Development Projects Aid Red Rock Resorts (RRR), Costs High",other,kept_random,True
+248,3715905,MU,2017-09-18 00:00:00 UTC,"After Hours Most Active for Sep 18, 2017 : MSFT, LC, CERN, BAC, MU, PFE, BABA, GE, CPN, AAPL, ISBC, ETFC",other,kept_random,True
+249,1037515,BDX,2020-04-17 00:00:00 UTC,"SHAREHOLDER ALERT BY FORMER LOUISIANA ATTORNEY GENERAL: KSF REMINDS BDX, SBT, TUP, TVTY ...",legal,kept_by_type,True
+250,3836685,OCFCP,2023-12-07 00:00:00 UTC,ANALYSIS-Global small-cap stocks lure bargain hunters after sluggish 2023,other,dropped_random,False
+251,40944,ALK,2016-04-04 00:00:00 UTC,"Earlier JP Morgan Upgraded Alaska Air Group to Neutral, Raised PT to $82.00",analyst_up,kept_by_type,True
+252,807733,TRGP,2018-01-25 00:00:00 UTC,Hess Midstream Partners and Targa Resources Announce a Joint Venture to Build a Gas Processing Plant in North Dakota,other,kept_random,True
+253,616537,NPO,2011-05-06 00:00:00 UTC,EnPro Industries Reports EPS of $0.71 vs. $0.69 Estimate; Revenues $269.6M vs. $232.4M Estimate,earnings,kept_by_type,True
+254,41794,ALKS,2015-02-11 00:00:00 UTC,Alkermes Shares Near High; Co Presenting at Leerink Conference,other,kept_random,True
+255,4151084,SNA,2021-11-16 00:00:00 UTC,Do Snap-on's (NYSE:SNA) Earnings Warrant Your Attention?,earnings,kept_by_type,True
+256,493834,KO,2019-07-01 00:00:00 UTC,"UPDATE: Morgan Stanley Maintains Overweight, Raises Coca-Cola Target To $57 As Firm Believes Co. 'offers a clearly superior LT growth outlook vs. CPG peers, with stronger pricing power and favorable strategy tweaks'",analyst_other,kept_random,True
+257,4387926,URBN,2017-09-03 00:00:00 UTC,"Apparel Retailers Are Struggling, and Urban Outfitters' Pain Is Relative",other,kept_random,True
+258,1840643,NXP,2016-09-13 00:00:00 UTC,Nuveen declares monthly distribution on National Funds,other,kept_random,True
+259,4500232,WHD,2022-03-09 00:00:00 UTC,How To YieldBoost Cactus From 0.8% To 30.9% Using Options,other,kept_random,True
+260,432848,IART,2012-01-09 00:00:00 UTC,Argus Downgrades Integra LifeSciences to Hold,analyst_down,kept_by_type,True
+261,2726998,CAG,2022-03-08 00:00:00 UTC,We Did The Math XRLV Can Go To $54,other,dropped_random,False
+262,2366518,ADSK,2021-01-11 00:00:00 UTC,"Notable Monday Option Activity: MSCI, BMY, ADSK",other,kept_random,True
+263,166249,CMCSA,2017-11-17 00:00:00 UTC,Players Network Reports Co. Recently Entered Confidential Settlement With Comcast,legal,kept_by_type,True
+264,1825374,NTAP,2019-09-04 00:00:00 UTC,"JE, ABMD, NTAP, CTST CLASS ACTION DEADLINES: Bernstein Liebhard LLP Reminds Investors in JE, ...",legal,kept_by_type,True
+265,595170,NBHC,2016-09-07 00:00:00 UTC,Hovde Group Initiates Coverage on National Bank Holdings at Market Perform,analyst_other,kept_by_type,True
+266,253098,DTE,2011-02-09 00:00:00 UTC,DTE Energy Reports Q4 EPS of $0.90 vs. $0.86,earnings,kept_by_type,True
+267,4512735,WIX,2021-06-16 00:00:00 UTC,"Wix Acquires Modalyst, Extends E-Commerce Platform",mna,kept_by_type,True
+268,1256019,DOW,2013-10-09 00:00:00 UTC,Dow Wins Second Bayer Lawsuit - Analyst Blog,legal,kept_by_type,True
+269,3883820,OXSQL,2023-12-12 00:00:00 UTC,Time to Buy These Top-Rated Stocks with Dividend Yields over 5%,other,dropped_random,False
+270,1063649,BMRN,2019-10-16 00:00:00 UTC,BioMarin Pharmaceutical (BMRN) Reports Next Week: Wall Street Expects Earnings Growth,earnings,kept_random,True
+271,485546,KELYA,2014-08-06 00:00:00 UTC,"Kelly Services, Inc. Reports Q2 EPS of $0.10 vs $0.18 Est; Revenue of $1.40B vs $1.41B Est",earnings,kept_random,True
+272,4276866,TRP,2023-06-06 00:00:00 UTC,EXCLUSIVE-Canada's TC Energy laying off staff -company spokesperson,other,kept_random,True
+273,428861,HUM,2015-01-06 00:00:00 UTC,UPDATE: Deutsche Bank Upgrades Humana Following Ninth Annual Employer Health Benefits Survey,analyst_up,kept_by_type,True
+274,3198991,FAF,2014-12-03 00:00:00 UTC,"First American Corporation (FAF) Ex-Dividend Date Scheduled for December 04, 2014",other,kept_random,True
+275,3738182,NET,2022-01-26 00:00:00 UTC,"3 Reasons to Buy Cloudflare, and 1 Reason to Sell",other,kept_random,True
+276,861946,WCN,2019-07-18 00:00:00 UTC,Oppenheimer Downgrades Waste Connections to Perform,analyst_down,kept_by_type,True
+277,3058070,EA,2023-07-24 00:00:00 UTC,Comcast (CMCSA) to Report Q2 Earnings: What's in the Cards?,earnings,dropped_random,False
+278,4251037,TM,2021-04-14 00:00:00 UTC,Does Volkswagen Stock Have Room To Grow At $35?,other,dropped_random,False
+279,1353828,EXR,2012-09-27 00:00:00 UTC,Unlocking Extraordinary Returns With Extra Space,other,kept_random,True
+280,464571,JAKK,2013-09-25 00:00:00 UTC,JAKKS Pacific Shares Give Up Morning Gains; Stock Upgraded to Hold at Needham,analyst_up,kept_by_type,True
+281,2646209,BMI,2022-08-30 00:00:00 UTC,SONY Plans to Tap Mobile Gaming Market With Savage Game Buyout,mna,dropped_random,False
+282,2728490,CAH,2023-12-06 00:00:00 UTC,CAH Factor-Based Stock Analysis,other,kept_random,True
+283,3260179,FL,2020-05-22 00:00:00 UTC,"Consumer Sector Update for 05/22/2020: BKE, FL, DE, XLP, XLY",other,dropped_random,False
+284,490129,KLAC,2014-03-20 00:00:00 UTC,UPDATE: Nomura Initiates Coverage on KLA-Tencor on Market Leader Position,analyst_other,kept_by_type,True
+285,863561,WDC,2017-12-11 00:00:00 UTC,Nikkei Asian Review Reports 'Toshiba and Western Digital close to ending dispute over memory sale',other,kept_by_type,True
+286,538032,MAR,2016-03-23 00:00:00 UTC,"Canaccord Genuity Maintains Buy on Marriott International, Lowers PT to $82.00",analyst_other,kept_by_type,True
+287,4435311,VIPS,2020-07-15 00:00:00 UTC,"After Hours Most Active for Jul 15, 2020 : ZNGA, QQQ, ATVI, ETRN, HBAN, CZR, WPX, COTY, VZ, ET, VIPS, VIAC",other,kept_by_type,True
+288,690084,PRIM,2016-11-10 00:00:00 UTC,Primoris Services Corporation Announces Industrial and Heavy Civil Awards Valued at $49 Million,other,kept_random,True
+289,802439,TMUS,2019-01-28 00:00:00 UTC,"US House Panels Issue Statement Highlighting Will Hold Hearing On Sprint/T-Mobile Merger On Feb. 13, 2019",mna,kept_by_type,True
+290,1718987,MDLZ,2013-02-25 00:00:00 UTC,Consumer Staples Stock Outlook - Feb 2013 - Zacks Analyst Interviews,earnings,dropped_random,False
+291,3160536,ESGRO,2023-12-08 00:00:00 UTC,Nokia (NOK) Solution Expedites 5G RedCap Advancements in UAE,other,dropped_random,False
+292,154683,CI,2013-02-14 00:00:00 UTC,"BMO Capital Maintains Outperform on Cigna Corporation, Raises PT to $70.00",analyst_other,kept_by_type,True
+293,4116296,SBUX,2018-01-25 00:00:00 UTC,"After-Hours Earnings Report for January 25, 2018 : INTC, SBUX, ISRG, WDC, KLAC, MXIM, CE, ETFC, SIVB, AJG, FLEX, PKI",earnings,kept_random,True
+294,3676154,MRK,2018-12-22 00:00:00 UTC,Better Buy: AbbVie vs. Merck,other,kept_random,True
+295,312463,EXPE,2020-05-21 09:46:37 UTC,"CFRA Maintains Hold on Expedia Group, Lowers Price Target to $82",analyst_other,kept_by_type,True
+296,4243587,TILE,2013-08-06 00:00:00 UTC,"Interface, Inc. (TILE) Ex-Dividend Date Scheduled for August 07, 2013",other,kept_by_type,True
+297,1319680,EPR,2016-12-12 00:00:00 UTC,EPR Properties: Price Target - Missed It By That Much,analyst_other,kept_by_type,True
+298,643783,OMER,2018-10-23 00:00:00 UTC,Omeros's OMS721 for Treatment of Hematopoietic Stem Cell Transplant is Granted Orphan Drug Designation by the FDA,legal,kept_by_type,True
+299,479016,JNPR,2011-01-26 00:00:00 UTC,Decent 4Q for Juniper Networks - Analyst Blog,other,dropped_random,False
+300,3232932,FFEB,2023-08-22 00:00:00 UTC,A Silver Rebound is Brewing Despite Interest Rate Pressure,other,dropped_random,False
